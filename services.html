@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Services | Msogwaba</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="services.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    Msogwaba Traditional Office
+    <span>Community Services</span>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#" class="active">Our Services</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="services-page">
+
+  <!-- SERVICE MENU -->
+  <aside class="services-menu">
+    <button onclick="openService('residence')">Proof of Residence</button>
+    <button onclick="openService('land')">Land Payments</button>
+    <button onclick="openService('judicial')">Judicial Cases</button>
+    <button onclick="openService('appointment')">Book Appointment</button>
+    <button onclick="openService('issues')">Report Issues</button>
+  </aside>
+
+  <!-- SERVICE CONTENT -->
+  <section class="services-content">
+
+    <!-- PROOF OF RESIDENCE -->
+    <div class="service-box" id="residence">
+      <h2>Proof of Residence</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="ID Number" required>
+        <input type="text" placeholder="Physical Address" required>
+        <input type="email" placeholder="Email Address" required>
+
+        <select>
+          <option>Payment Method</option>
+          <option>Card</option>
+          <option>EFT</option>
+          <option>Mobile Money</option>
+        </select>
+
+        <p><strong>Fee:</strong> R75</p>
+        <button type="submit">Pay & Receive PDF via Email</button>
+      </form>
+    </div>
+
+    <!-- LAND PAYMENT -->
+    <div class="service-box" id="land">
+      <h2>Annual Land Payment</h2>
+      <form>
+        <input type="text" placeholder="Land Holder Name">
+        <input type="text" placeholder="Plot / Stand Number">
+        <input type="email" placeholder="Email">
+
+        <p><strong>Annual Fee:</strong> R75</p>
+
+        <select>
+          <option>Payment Method</option>
+          <option>Card</option>
+          <option>EFT</option>
+        </select>
+
+        <button type="submit">Pay Land Fee</button>
+      </form>
+    </div>
+
+    <!-- JUDICIAL CASES -->
+    <div class="service-box" id="judicial">
+      <h2>Judicial & Traditional Cases</h2>
+      <p>Handle disputes according to customary law.</p>
+
+      <form>
+        <input type="text" placeholder="Case Reference Number">
+        <button type="submit">Track Case</button>
+      </form>
+    </div>
+
+    <!-- APPOINTMENT -->
+    <div class="service-box" id="appointment">
+      <h2>Book Appointment</h2>
+
+      <form>
+        <select>
+          <option>Select Official</option>
+          <option>Traditional Leader</option>
+          <option>Land Allocation Officer</option>
+        </select>
+
+        <select>
+          <option>Availability</option>
+          <option>Available</option>
+          <option>Not Available</option>
+        </select>
+
+        <textarea placeholder="Purpose of Appointment"></textarea>
+
+        <p>⚠ Bring your ID if appointment is successful</p>
+        <button type="submit">Request Appointment</button>
+      </form>
+    </div>
+
+    <!-- REPORT ISSUES -->
+    <div class="service-box" id="issues">
+      <h2>Report Community Issues</h2>
+
+      <form>
+        <select>
+          <option>Issue Type</option>
+          <option>Land Dispute</option>
+          <option>Safety Issue</option>
+          <option>Service Delivery</option>
+        </select>
+
+        <textarea placeholder="Describe the issue"></textarea>
+
+        <label>
+          <input type="checkbox"> Report Anonymously
+        </label>
+
+        <button type="submit">Submit Report</button>
+      </form>
+    </div>
+
+  </section>
+
+</main>
+
+</body>
+</html>
